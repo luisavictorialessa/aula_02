@@ -1,0 +1,11 @@
+.titulo{
+    color: hotpink;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+#banner{
+
+    height: 400px;
+    width: 800px;
+}
